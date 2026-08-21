@@ -1,0 +1,11 @@
+# rose-pine.nb-theme
+#
+# Rosé Pine color theme for nb.
+# Palette source: rose-pine.yaml (accent/foreground/background).
+# nb only sets highlight colors; set your terminal background to #191724
+# and foreground to #e0def4 for the full Rosé Pine look.
+if [[ "${NB_COLOR_THEME}" == "rose-pine" ]]
+then
+  export NB_COLOR_PRIMARY=181   # accent  #ebbcba
+  export NB_COLOR_SECONDARY=189 # foreground #e0def4
+fi
